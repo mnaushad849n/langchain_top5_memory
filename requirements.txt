@@ -5,6 +5,3 @@ langchain-google-genai>=4,<5
 langchain-cohere>=0.5,<1
 streamlit>=1.67,<2
 python-dotenv>=1,<2
-sqlalchemy>=2,<3
-networkx>=3,<4
-transformers>=4,<6
